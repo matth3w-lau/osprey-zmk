@@ -59,7 +59,7 @@
         hey: hey {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(G) &kp T &kp N0 &kp E &kp T &kp T &kp LS(F) &kp LS(J) &kp LS(V) &kp W &kp LS(G) &kp V &kp LS(D) &kp R &kp N2 &kp LS(V)>;
+            bindings = <&kp LS(H) &kp B &kp N1 &kp LS(C) &kp LS(U) &kp LS(W) &kp P &kp LS(F) &kp LS(Z) &kp LS(L) &kp LS(M) &kp K &kp K &kp N7 &kp LS(H) &kp LS(K)>;
             label = "HEY";
         };
 
