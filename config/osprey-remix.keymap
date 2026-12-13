@@ -4,6 +4,7 @@
 #include <dt-bindings/zmk/outputs.h>
 
 &lt { flavor = "hold-preferred"; };
+&soft_off { hold-time-ms = <2000>; };
 
 / {
     combos {
@@ -123,10 +124,10 @@
 
         system_layer {
             bindings = <
-&tog 1  &trans         &trans         &trans         &trans         &trans         &trans        &trans          &trans        &trans  &trans  &bootloader
+&tog 1  &trans         &trans         &trans         &trans         &trans         &trans        &trans          &trans        &trans  &studio_unlock  &bootloader
 &trans  &bt BT_SEL 4   &bt BT_SEL 3   &bt BT_SEL 2   &bt BT_SEL 1   &bt BT_SEL 0   &out OUT_USB  &out OUT_BLE    &out OUT_TOG  &trans  &trans  &trans
 &trans  &bt BT_DISC 4  &bt BT_DISC 3  &bt BT_DISC 2  &bt BT_DISC 1  &bt BT_DISC 0  &bt BT_CLR    &bt BT_CLR_ALL  &trans        &trans  &trans  &trans
-                                      &trans         &trans         &trans         &trans        &trans          &trans
+                                      &trans         &trans         &trans         &trans        &trans          &soft_off
             >;
         };
     };
